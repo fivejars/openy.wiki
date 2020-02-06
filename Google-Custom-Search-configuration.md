@@ -54,18 +54,18 @@ If you are already registered as a Non-profit in Google:
 1. Click **Setup** then **Make Money**
 1. Toggle the **Show Ads** option to off. 
 
-## Information for developers.
+## Information for developers
 
 [Google Custom Search Developers documentation ](https://developers.google.com/custom-search/docs/overview)
 
-### Enabling via drush
+### Enabling via Drush
 
 Use the following snippet to enable the package on existing websites:
 `drush en openy_google_search`
 
-### Configuring the module via drush
+### Configuring the module via Drush
 
-Use the following snippet when you install Open Y via drush to set the Search Engine ID:
+Use the following snippet when you install Open Y via Drush to set the Search Engine ID:
 ```
 drush site-install openy \
    --account-pass=password \
