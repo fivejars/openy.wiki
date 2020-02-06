@@ -34,10 +34,12 @@ Upon installation, the modules create a Landing page for search results and poin
   1. Click "Create".
 1. On the newly created Search Engine page there is the `Search engine ID` field. Use this value in the Open Y Google Search configuration form.
 
-## Configure the Search Engine look and feel
+## Configuring the Search Engine look and feel
 
 1. Go to `Look and feel` section of the Search Engine
 1. In the `Layout` tab, select `Full width` option and click `Save`
+
+If this change hasn't made, the search results on the website are shown in a popup window.
 
 ## Dealing with ads
 
