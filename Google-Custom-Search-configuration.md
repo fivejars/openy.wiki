@@ -25,8 +25,21 @@ Upon installation, the modules create a Landing page for search results and poin
 Use the following snippet to enable the package on existing websites:
 `drush en openy_google_search`
 
-Use the following snippet when you install Open Y via drush:
+Use the following snippet when you install Open Y via drush to set the Search Engine ID:
+```
+drush site-install openy \
+   --account-pass=password \
+   --db-url="mysql://user:pass@host:3306/db" \
+   --root=/var/www/docroot \
+   openy_configure_profile.preset=extended \
+   openy_theme_select.theme=openy_rose \
+   openy_third_party_services.google_search_engine_id="01234567890123456789:abcedefgh"
+```
 
+The `openy_third_party_services.google_search_engine_id` parameter sets the Search Engine ID (`01234567890123456789:abcedefgh` in the example).
+
+Use the following snippet to set the Search Engine ID on already installed websites:
+`drush config-set openy_google_search.settings google_engine_id "01234567890123456789:abcedefgh"`
 
 ## Configuring the Google Search modules
 1. Go to the Google Search settings form (Admin menu > Open Y > Settings > Google Search settings, or `/admin/openy/settings/google-search`).
