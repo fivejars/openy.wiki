@@ -28,10 +28,10 @@ Upon installation, the modules create a Landing page for search results and poin
 
 1. Go to https://cse.google.com/, register if you haven't yet, log in if you aren't logged in.
 1. Create the Search Engine (this process is explained in Google documentation https://support.google.com/customsearch/answer/4513882?hl=en&ref_topic=4513742):
-  1. Click "New Search Engine".
-  1. Specify the domain of your website (e.g. `www.openymca.org`).
-  1. Specify the name of the Search Engine (e.g. `openymca.org`).
-  1. Click "Create".
+   1. Click "New Search Engine".
+   1. Specify the domain of your website (e.g. `www.openymca.org`).
+   1. Specify the name of the Search Engine (e.g. `openymca.org`).
+   1. Click "Create".
 1. On the newly created Search Engine page there is the `Search engine ID` field. Use this value in the Open Y Google Search configuration form.
 
 ## Configuring the Search Engine look and feel
@@ -71,15 +71,15 @@ Refinements appear in the search results page as tabs. The content of each tab i
 To set up a dedicated tab in search results for Blog posts do the following:
 1. In Control panel, go to `Search features` > `Refinements`
 1. Click `Add`
-  1. Set the name of the refinement to `Blog`
-  1. Select `Search only the sites with this label` for `How to search sites with this label?`
-  1. Click `Ok`
+   1. Set the name of the refinement to `Blog`
+   1. Select `Search only the sites with this label` for `How to search sites with this label?`
+   1. Click `Ok`
 1. Go to `Setup` 
 1. Find `Sites to search`, click `Add`
-  1. Add the `yourymcadomain.org/blog/*` in the text field
-  1. Select `Blog` in the Label dropdown
-  1. Select `Include just this specific page or URL pattern I have entered`
-  1. Click `Save`
+   1. Add the `yourymcadomain.org/blog/*` in the text field
+   1. Select `Blog` in the Label dropdown
+   1. Select `Include just this specific page or URL pattern I have entered`
+   1. Click `Save`
 
 The search results page now shows the `Blog` tab that only shows blog entries relevant to the search term.
 
@@ -94,6 +94,7 @@ Official Google documentation https://support.google.com/customsearch/answer/454
 ### Enabling via Drush
 
 Use the following snippet to enable the package on existing websites:
+
 `drush en openy_google_search`
 
 ### Configuring the module via Drush
@@ -112,4 +113,5 @@ drush site-install openy \
 The `openy_third_party_services.google_search_engine_id` parameter sets the Search Engine ID (`01234567890123456789:abcedefgh` in the example).
 
 Use the following snippet to set the Search Engine ID on already installed websites:
+
 `drush config-set openy_google_search.settings google_engine_id "01234567890123456789:abcedefgh"`
