@@ -25,6 +25,10 @@ Upon installation, the modules create a Landing page for search results and poin
 Use the following snippet to enable the package on existing websites:
 `drush en openy_google_search`
 
+## Configuring the Google Search modules
+1. Go to the Google Search settings form (Admin menu > Open Y > Settings > Google Search settings, or `/admin/openy/settings/google-search`).
+1. Set the value of the `Google Search ID` field (see the following <a href="#obtaining-google-search-id">section</a> for details) and submit the form.
+
 Use the following snippet when you install Open Y via drush to set the Search Engine ID:
 ```
 drush site-install openy \
@@ -41,10 +45,6 @@ The `openy_third_party_services.google_search_engine_id` parameter sets the Sear
 Use the following snippet to set the Search Engine ID on already installed websites:
 `drush config-set openy_google_search.settings google_engine_id "01234567890123456789:abcedefgh"`
 
-## Configuring the Google Search modules
-1. Go to the Google Search settings form (Admin menu > Open Y > Settings > Google Search settings, or `/admin/openy/settings/google-search`).
-1. Set the value of the `Google Search ID` field (see the following <a href="#obtaining-google-search-id">section</a> for details) and submit the form.
-
 ## Obtaining Search Engine ID
 
 1. Go to https://cse.google.com/, register if you haven't yet, log in if you aren't logged in.
@@ -54,6 +54,11 @@ Use the following snippet to set the Search Engine ID on already installed websi
   1. Specify the name of the Search Engine (e.g. `openymca.org`).
   1. Click "Create".
 1. On the newly created Search Engine page there is the `Search engine ID` field. Use this value in the Open Y Google Search configuration form.
+
+## Configure the Search Engine look and feel
+
+1. Go to `Look and feel` section of the Search Engine
+1. In the `Layout` tab, select `Full width` option and click `Save`
 
 ## Dealing with ads.
 
