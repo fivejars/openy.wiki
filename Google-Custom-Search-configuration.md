@@ -20,6 +20,14 @@ In order to do that:
 Now the search modules are enabled and the header of the website should have a search field. 
 Upon installation, the modules create a Landing page for search results and point the header search form to the page.
 
+### Enabling via drush
+
+Use the following snippet to enable the package on existing websites:
+`drush en openy_google_search`
+
+Use the following snippet when you install Open Y via drush:
+
+
 ## Configuring the Google Search modules
 1. Go to the Google Search settings form (Admin menu > Open Y > Settings > Google Search settings, or `/admin/openy/settings/google-search`).
 1. Set the value of the `Google Search ID` field (see the following <a href="#obtaining-google-search-id">section</a> for details) and submit the form.
