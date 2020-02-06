@@ -2,8 +2,6 @@
 
 The February 11, 2020 Open Y release introduces Google Custom Search for the website out of the box.
 
-This is a free service that allows you to get 
-
 ## Enabling the module
 
 ### Fresh installations
@@ -53,6 +51,8 @@ If you are already registered as a Non-profit in Google:
 1. From the [CSE Control Panel](https://cse.google.com), select the search engine you want to change.
 1. Click **Setup** then **Make Money**
 1. Toggle the **Show Ads** option to off. 
+
+## Advanced setup
 
 ## Information for developers
 
