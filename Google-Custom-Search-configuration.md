@@ -2,6 +2,8 @@
 
 The February 11, 2020 Open Y release introduces Google Custom Search for the website out of the box.
 
+This is a free service that allows you to get 
+
 ## Enabling the module
 
 ### Fresh installations
@@ -53,6 +55,8 @@ If you are already registered as a Non-profit in Google:
 1. Toggle the **Show Ads** option to off. 
 
 ## Information for developers.
+
+[Google Custom Search Developers documentation ](https://developers.google.com/custom-search/docs/overview)
 
 ### Enabling via drush
 
