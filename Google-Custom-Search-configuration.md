@@ -20,30 +20,9 @@ In order to do that:
 Now the search modules are enabled and the header of the website should have a search field. 
 Upon installation, the modules create a Landing page for search results and point the header search form to the page.
 
-### Enabling via drush
-
-Use the following snippet to enable the package on existing websites:
-`drush en openy_google_search`
-
 ## Configuring the Google Search modules
 1. Go to the Google Search settings form (Admin menu > Open Y > Settings > Google Search settings, or `/admin/openy/settings/google-search`).
 1. Set the value of the `Google Search ID` field (see the following <a href="#obtaining-google-search-id">section</a> for details) and submit the form.
-
-Use the following snippet when you install Open Y via drush to set the Search Engine ID:
-```
-drush site-install openy \
-   --account-pass=password \
-   --db-url="mysql://user:pass@host:3306/db" \
-   --root=/var/www/docroot \
-   openy_configure_profile.preset=extended \
-   openy_theme_select.theme=openy_rose \
-   openy_third_party_services.google_search_engine_id="01234567890123456789:abcedefgh"
-```
-
-The `openy_third_party_services.google_search_engine_id` parameter sets the Search Engine ID (`01234567890123456789:abcedefgh` in the example).
-
-Use the following snippet to set the Search Engine ID on already installed websites:
-`drush config-set openy_google_search.settings google_engine_id "01234567890123456789:abcedefgh"`
 
 ## Obtaining Search Engine ID
 
@@ -70,3 +49,28 @@ If you are already registered as a Non-profit in Google:
 1. From the [CSE Control Panel](https://cse.google.com), select the search engine you want to change.
 1. Click **Setup** then **Make Money**
 1. Toggle the **Show Ads** option to off. 
+
+## Information for developers.
+
+### Enabling via drush
+
+Use the following snippet to enable the package on existing websites:
+`drush en openy_google_search`
+
+### Configuring the module via drush
+
+Use the following snippet when you install Open Y via drush to set the Search Engine ID:
+```
+drush site-install openy \
+   --account-pass=password \
+   --db-url="mysql://user:pass@host:3306/db" \
+   --root=/var/www/docroot \
+   openy_configure_profile.preset=extended \
+   openy_theme_select.theme=openy_rose \
+   openy_third_party_services.google_search_engine_id="01234567890123456789:abcedefgh"
+```
+
+The `openy_third_party_services.google_search_engine_id` parameter sets the Search Engine ID (`01234567890123456789:abcedefgh` in the example).
+
+Use the following snippet to set the Search Engine ID on already installed websites:
+`drush config-set openy_google_search.settings google_engine_id "01234567890123456789:abcedefgh"`
