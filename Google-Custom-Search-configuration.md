@@ -5,17 +5,31 @@ The February 11, 2020 release of Open Y introduces Google Custom Search for the 
 ## Enabling the module
 
 ### Fresh installations
-The search feature is enabled out-of-the-box.
+The search feature is included in the extended installation type.
 
-If you are installing a fresh Open Y website and going through the installation process via the Web interface on the 3rd party integration steps you are asked for Google Search ID. If you specify the Google Search ID in this form your site's search feature is up.
+If you are installing a fresh Open Y website and going through the installation process via the Web interface, on the 3rd party integration step you can specify Google Search ID. If you specify the Google Search ID in this form your site's search feature is up.
 
 ### Existing websites
 The search feature is not automatically enabled after upgrading an Open Y website. You have to manually enable it.
 
-To do that:
-1. Login as an admin (or a user with administrator role).
+In order to do that:
+1. Login as an admin (or a user with the `administrator` role).
 2. Go to the Open Y package install page (Admin menu > Open Y > Extend > Install, or `/admin/openy/extend/list`)
-3. Find SEARCH package there, tick the checkbox and submit the form
-4. Go to the Google Search settings form (Admin menu > Open Y > Settings > Google Search settings, or `/admin/openy/settings/google-search`)
-5. 
+3. Find the `SEARCH` package there, tick the checkbox and submit the form.
+4. Go to the Google Search settings form (Admin menu > Open Y > Settings > Google Search settings, or `/admin/openy/settings/google-search`).
+5. Set the value of the `Google Search ID` field and submit the form.
+
+Now the search modules are enabled and the header of the website should have a search field. 
+Upon installation, the modules create a Landing page for search results and point the header search form to the page.
+
+## Obtaining Google Search ID
+
+1. Go to https://cse.google.com/, register if you haven't yet, login 
+2. Create the Search Engine (this process is explained in Google documentation https://support.google.com/customsearch/answer/4513882?hl=en&ref_topic=4513742):
+  1. Click "New Search Engine"
+  2. Specify the domain of your website (e.g. `www.openymca.org`)
+  3. Specify the name of the Search Engine (e.g. `openymca.org`)
+  4. Click "Create"
+3. On the newly created Search Engine page there is the `Search engine ID` field. Use this value in the Open Y Google Search configuration form.
+
 
