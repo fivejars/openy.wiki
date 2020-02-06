@@ -1,6 +1,6 @@
 # Google Custom Search configuration
 
-The February 11, 2020 release of Open Y introduces Google Custom Search for the website out of the box.
+The February 11, 2020 Open Y release introduces Google Custom Search for the website out of the box.
 
 ## Enabling the module
 
