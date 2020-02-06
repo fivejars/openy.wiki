@@ -54,6 +54,39 @@ If you are already registered as a Non-profit in Google:
 
 ## Advanced setup
 
+Official Google documentation https://support.google.com/customsearch/topic/4542213?hl=en&ref_topic=4513868
+
+### Mutli-site search
+
+You can add not only your website's domain but other domains as well if you have other websites dedicated to your Association but split from the main website.
+
+### Refinements and facets
+
+https://support.google.com/customsearch/answer/4542637?hl=en&ctx=topic&topic=2642564&visit_id=637166170019174137-3540762397&rd=1
+
+Refinements let users filter results according to categories you provide.
+
+Refinements appear in the search results page as tabs. The content of each tab is configured in Search features > Refinement section of the Custom Search Control panel.
+
+To set up a dedicated tab in search results for Blog posts do the following:
+1. In Control panel, go to `Search features` > `Refinements`
+1. Click `Add`
+  1. Set the name of the refinement to `Blog`
+  1. Select `Search only the sites with this label` for `How to search sites with this label?`
+  1. Click `Ok`
+1. Go to `Setup` 
+1. Find `Sites to search`, click `Add`
+  1. Add the `yourymcadomain.org/blog/*` in the text field
+  1. Select `Blog` in the Label dropdown
+  1. Select `Include just this specific page or URL pattern I have entered`
+  1. Click `Save`
+
+The search results page now shows the `Blog` tab that only shows blog entries relevant to the search term.
+
+### Promotions
+
+Official Google documentation https://support.google.com/customsearch/answer/4542640?hl=en&ref_topic=4542213
+
 ## Information for developers
 
 [Google Custom Search Developers documentation ](https://developers.google.com/custom-search/docs/overview)
