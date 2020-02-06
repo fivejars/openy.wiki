@@ -36,7 +36,7 @@ Upon installation, the modules create a Landing page for search results and poin
 
 ## Dealing with ads.
 
-By default, a newly created Search engines use Free Edition (with ads). As YMCA are non-profit organizations they have the option to switch to Non-profit Edition of the CSE where it is possible to disable ads. 
+By default, newly created Search engines use Free Edition (with ads) of the service. As YMCAs are non-profit organizations they have the option to switch to Non-profit Edition of the CSE, where it is possible to disable ads. 
 
 Take a look here https://support.google.com/customsearch/answer/4542102?hl=en&ctx=topic
 
