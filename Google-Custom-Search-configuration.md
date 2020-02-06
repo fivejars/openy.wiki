@@ -39,7 +39,7 @@ Upon installation, the modules create a Landing page for search results and poin
 1. Go to `Look and feel` section of the Search Engine
 1. In the `Layout` tab, select `Full width` option and click `Save`
 
-## Dealing with ads.
+## Dealing with ads
 
 By default, newly created Search engines use Free Edition (with ads) of the service. As YMCAs are non-profit organizations they have the option to switch to Non-profit Edition of the CSE, where it is possible to disable ads. 
 
