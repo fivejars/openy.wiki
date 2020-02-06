@@ -13,16 +13,16 @@ If you are installing a fresh Open Y website and going through the installation 
 The search feature is not automatically enabled after upgrading an Open Y website. You have to manually enable it.
 
 In order to do that:
-1. Login as an admin (or a user with the `administrator` role).
+1. Log in as an admin (or a user with the `administrator` role).
 2. Go to the Open Y package install page (Admin menu > Open Y > Extend > Install, or `/admin/openy/extend/list`)
 3. Find the `SEARCH` package there, tick the checkbox and submit the form.
 4. Go to the Google Search settings form (Admin menu > Open Y > Settings > Google Search settings, or `/admin/openy/settings/google-search`).
-5. Set the value of the `Google Search ID` field and submit the form.
+5. Set the value of the `Google Search ID` field (see <a href="#Obtaining Google Search ID">Obtaining Google Search ID</a> for details) and submit the form.
 
 Now the search modules are enabled and the header of the website should have a search field. 
 Upon installation, the modules create a Landing page for search results and point the header search form to the page.
 
-## Obtaining Google Search ID
+## [Obtaining Google Search ID]
 
 1. Go to https://cse.google.com/, register if you haven't yet, login 
 2. Create the Search Engine (this process is explained in Google documentation https://support.google.com/customsearch/answer/4513882?hl=en&ref_topic=4513742):
