@@ -32,4 +32,13 @@ Upon installation, the modules create a Landing page for search results and poin
   4. Click "Create"
 3. On the newly created Search Engine page there is the `Search engine ID` field. Use this value in the Open Y Google Search configuration form.
 
+## Dealing with ads.
 
+By default, a newly created Search engines use Free Edition (with ads). As YMCA are non-profit organizations they have the option to switch to Non-profit Edition of the CSE where it is possible to disable ads. 
+
+Take a look here https://support.google.com/customsearch/answer/4542102?hl=en&ctx=topic
+
+If you are already registered as a Non-profit in Google:
+1. From the [CSE Control Panel](https://cse.google.com), select the search engine you want to change.
+1. Click **Setup** then **Make Money**
+1. Toggle the **Show Ads** option to off. 
