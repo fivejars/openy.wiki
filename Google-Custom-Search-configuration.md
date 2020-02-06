@@ -94,8 +94,9 @@ Official Google documentation https://support.google.com/customsearch/answer/454
 ### Enabling via Drush
 
 Use the following snippet to enable the package on existing websites:
-
-`drush en openy_google_search`
+```
+drush en openy_google_search
+```
 
 ### Configuring the module via Drush
 
@@ -113,5 +114,6 @@ drush site-install openy \
 The `openy_third_party_services.google_search_engine_id` parameter sets the Search Engine ID (`01234567890123456789:abcedefgh` in the example).
 
 Use the following snippet to set the Search Engine ID on already installed websites:
-
-`drush config-set openy_google_search.settings google_engine_id "01234567890123456789:abcedefgh"`
+```
+drush config-set openy_google_search.settings google_engine_id "01234567890123456789:abcedefgh"
+```
