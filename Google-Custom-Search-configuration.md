@@ -23,7 +23,7 @@ Upon installation, the modules create a Landing page for search results and poin
 
 ## Configuring the Google Search modules
 1. Go to the Google Search settings form (Admin menu > Open Y > Settings > Google Search settings, or `/admin/openy/settings/google-search`).
-1. Set the value of the `Google Search ID` field (see the following <a href="#obtaining-google-search-id">section</a> for details) and submit the form.
+1. Set the value of the `Google Search ID` field (see the following <a href="#obtaining-search-engine-id">section</a> for details) and submit the form.
 
 ## Obtaining Search Engine ID
 
