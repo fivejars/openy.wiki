@@ -5,7 +5,8 @@ The February 11, 2020 Open Y release introduces Google Custom Search for the web
 ## Enabling the module
 
 ### Fresh installations
-The search feature is included in the extended installation type.
+The search feature is included in the `Extended` installation type.
+For `Standard` see the <a href="#existing-websites">Existing websites</a> section.
 
 If you are installing a fresh Open Y website and going through the installation process via the Web interface, on the 3rd party integration step you can specify Google Search ID. If you specify the Google Search ID in this form your site's search feature is up.
 
