@@ -61,6 +61,8 @@ Official Google documentation https://support.google.com/customsearch/topic/4542
 
 You can add not only your website's domain but other domains as well if you have other websites dedicated to your Association but split from the main website.
 
+You can also add not only the whole websites but their parts by specifying patterns like `example.com/blog/*`.
+
 ### Refinements and facets
 
 https://support.google.com/customsearch/answer/4542637?hl=en&ctx=topic&topic=2642564&visit_id=637166170019174137-3540762397&rd=1
