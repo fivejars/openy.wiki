@@ -27,6 +27,6 @@ To register a new account:
       1. Click `Create Distribution`
 
 1. You are redirected to the listing of distributions with the new distribution in status `In Progress` and with state `Enabled`.
-   1. It will take some time to the service to initialize
+   1. It will take some time for the service to initialize
 1. Use the new distribution domain name (should look like abcdef1234567.cloudfront.net) to replace the original map provider domain name.
 
